@@ -1,5 +1,12 @@
 # Newest first. `pdf` and `keywords` are optional. Use <b> to highlight the author.
 - year: 2026
+  title: "PILAPS: A Bilingual Benchmark for Evaluating Pragmatic Inference across Phenomena and Settings"
+  authors: J Cao, A Korhonen, <b>CC Liu</b>
+  venue: arXiv preprint
+  pdf: https://arxiv.org/pdf/2611.25459
+  keywords: [Pragmatics, Multilingual, Dataset]
+
+- year: 2026
   title: Cultural Adaptation within Repeated Social Interactions
   authors: <b>CC Liu</b>, R Reichart, A Korhonen
   venue: arXiv preprint

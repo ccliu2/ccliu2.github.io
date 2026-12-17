@@ -1,0 +1,81 @@
+# Themes for Chen Cecilia Liu's research map.
+# Every paper in papers.yaml belongs to one theme.
+# Optional `subclusters:` groups related papers inside a theme bubble.
+# Colors are tuned to match the site's muted editorial palette (--link: #344f60).
+
+layout: bubbles
+timeline: beside
+cross_theme_links: manual
+
+themes:
+  - name: Cultural Adaptation & Alignment
+    color: '#344f60'
+    papers:
+      - liu2026carsi
+      - liu2025clca
+      - liu2025coop
+      - pawar2026values
+      - dillion2026judgments
+      - adilazuarda2025narratives
+      - tonga2026archives
+      - liu2025survey
+      - liu2024maps
+      - nguyen2026riddles
+      - chang2026globalpiqa
+    subclusters:
+      - name: Cultural Learning
+        color: '#1b6085'
+        papers:
+          - liu2026carsi
+          - liu2025clca
+          - liu2025coop
+      - name: Commonsense & Benchmarks
+        color: '#6d94ab'
+        papers:
+          - nguyen2026riddles
+          - chang2026globalpiqa
+          - tonga2026archives
+
+  - name: Pragmatics, Figurative & Emotion
+    color: '#9c5a44'
+    papers:
+      - cao2026pilaps
+      - liu2026culturecare
+      - liu2022figmemes
+      - liu2019dens
+
+  - name: Multimodal
+    color: '#6c5b7b'
+    papers:
+      - alam2025maya
+      - liu2023xvqa
+      - geigle2023vision
+
+  - name: Generalization & Early Period of Training
+    color: '#8b734b'
+    papers:
+      - liu2024early
+      - liu2024fun
+
+# Hand-curated links (automatic cross-theme links are disabled via cross_theme_links: manual).
+add:
+  - [liu2024early, pawar2026values, "early period of training"]
+  - [liu2024fun, pawar2026values, "early period of training"]
+  - [liu2024fun, liu2023xvqa, "generalization"]
+  - [liu2024fun, liu2022figmemes, "generalization"]
+  - [geigle2023vision, liu2022figmemes, "multimodal"]
+  - [liu2024early, liu2024fun, "early period of training"]
+  - [liu2025coop, liu2026carsi, "norms and social interaction in LLM agents"]
+  - [liu2025coop, liu2025clca, "cultural learning, social interaction"]
+  - [liu2024maps, liu2025survey, "culture"]
+  - [liu2026culturecare, liu2025survey, "culture"]
+  - [cao2026pilaps, liu2024maps, "pragmatics"]
+  - [cao2026pilaps, liu2025clca, "theory-of-mind, intention"]
+  - [pawar2026values, adilazuarda2025narratives, "cultural values"]
+  - [pawar2026values, liu2025clca, "cultural values"]
+  - [adilazuarda2025narratives, liu2025clca, "cultural values"]
+  - [tonga2026archives, chang2026globalpiqa, "common sense"]
+  - [tonga2026archives, nguyen2026riddles, "common sense"]
+  - [chang2026globalpiqa, nguyen2026riddles, "common sense"]
+
+ignore_words: [language, languages, model, models, llm, llms, large, task, tasks, performance, data, dataset, work, nlp]

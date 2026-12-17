@@ -12,4 +12,4 @@ owner:
   google_scholar: eNFB3fgAAAAJ
   linkedin: chen-cecilia-liu-28432b2b
 
-exclude: [Gemfile, Gemfile.lock, LICENSE, README.md]
+exclude: [Gemfile, Gemfile.lock, LICENSE, README.md, research-map]

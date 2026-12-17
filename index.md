@@ -38,6 +38,15 @@ If you are a student at Cambridge and looking for a project, please see [here](h
 
 ---
 
+### Research
+
+
+<script src="/assets/js/research-map.js?v={{ site.time | date: '%s' }}"></script>
+
+<p class="note">The fantastic interactive map was from <a href="https://github.com/xuyiqing/research-map">here</a>.</p>
+
+---
+
 Here are some of the works that I've done during my PhD, and I am still very interested in these ideas:
 * Cross-lingual generalization (e.g., plasticity, spurious correlations etc.: [FUN](https://aclanthology.org/2024.naacl-long.111/), [Early training](https://arxiv.org/abs/2403.15210))
 * Culturally aware and adapted NLP ([MAPS](https://aclanthology.org/2024.naacl-long.112/), [Survey](https://aclanthology.org/2025.tacl-1.31/))

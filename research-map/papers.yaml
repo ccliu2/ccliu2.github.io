@@ -1,0 +1,379 @@
+# Papers for the research map, synced from _data/publications.yml.
+# Rebuild after edits with:
+#   python3 research-map/build.py --out research-map/site && cp research-map/site/research-map.js assets/js/research-map.js
+
+name: CC Liu
+title: "Chen Cecilia Liu: Research Map"
+
+papers:
+
+  # --- Cultural Adaptation & Alignment ----------------------------------------------------------
+
+  - key: liu2026carsi
+    title: "Cultural Adaptation within Repeated Social Interactions"
+    handle: "CARSI: Repeated Social Interactions"
+    authors: [CC Liu, R Reichart, A Korhonen]
+    year: 2026
+    status: Under Review
+    venue: arXiv preprint
+    url: https://arxiv.org/pdf/2611.08334
+    abstract: >
+      Much of human culture is tacit and is typically learned through situated social interaction.
+      As LLMs are deployed as interactive agents across diverse communities, assessing their
+      cultural competence demands moving beyond existing question-answering approaches, shifting
+      from what they know to how they adapt. In this work, we broaden the scope of cultural
+      adaptation in NLP by investigating whether LLMs can adapt through repeated interactions via
+      a sandbox environment. By reframing cultural adaptation as a continuous process of norm
+      assimilation through social interaction, our work demonstrates that memory mechanisms foster
+      longitudinal learning across repeated interactions, facilitate transfer to different social
+      settings, and enable multilingual norm assimilation across five languages. Together, our
+      findings lay the groundwork for continuous, interaction-driven cultural adaptation in LLMs.
+
+  - key: pawar2026values
+    title: "Unintended Side Effects of Value Training in LLMs"
+    handle: "Side Effects of Value Training"
+    authors: [S Pawar, CC Liu, A Korhonen, I Augenstein]
+    year: 2026
+    status: Under Review
+    venue: arXiv preprint
+    url: https://arxiv.org/pdf/2610.29922
+    abstract: >
+      As LLMs are increasingly deployed in value-sensitive contexts, aligning them with human
+      values has emerged as a post-training objective in NLP, aimed at instilling additional
+      values and guiding model behaviour. However, current evaluations remain narrow. Because
+      values are interconnected, it is unclear how fine-tuning for specific values alters
+      unrelated capabilities and behaviours. In this work, we adapt four instruction-tuned LLMs
+      across individual Hofstede's value dimensions and evaluate them on both cross-value transfer
+      and broader behaviours. We find that value-specific training produces unintended side
+      effects on untrained values, risk preferences, social cognition, and safety traits.
+      Consequently, we suggest that value alignment after post-training should incorporate broader
+      behavioral evaluations, and we highlight the need to investigate where additional value
+      training might best fit into the pipeline.
+
+  - key: dillion2026judgments
+    title: "LLMs Can Better Capture Human Judgments-With the Right Prompts"
+    handle: "Capturing Human Judgments"
+    authors: [D Dillion, CC Liu, B Wang, D Barolo, T Rajore, N Tandon, P Ravikumar, et al.]
+    year: 2026
+    venue: Frontiers in Social Psychology (in-press)
+    url: https://arxiv.org/abs/2606.12754
+    abstract: >
+      Are large language models (LLMs) bad at capturing human judgment? Two commonly stated
+      limitations are that LLMs fail to capture full distributions of responses, and that their
+      judgments are unstable across wording variations. We demonstrate simple prompting strategies
+      that mitigate these limitations. Across two datasets--a U.S.-representative set of 144 moral
+      scenarios and 38 moral beliefs from the International Social Survey Programme's Family and
+      Changing Gender Roles module covering 32 countries--we show how simple elicitation
+      techniques help improve AI-human alignment. First, prompting models to report standard
+      deviations and response proportions recovers the full range of human responses better than
+      common strategies. Second, ensuring scenarios are clear to human participants--as reflected
+      in human confusion ratings--is associated with stronger model alignment, and LLMs can track
+      human confusion ratings.
+
+  - key: liu2026culturecare
+    title: "Tailored Emotional LLM-Supporter: Enhancing Cultural Sensitivity"
+    handle: "CultureCare: Emotional Support"
+    authors: [CC Liu, H Arnaout, N Kovačić, D Atzil-Slonim, I Gurevych]
+    year: 2026
+    venue: EACL
+    url: https://arxiv.org/pdf/2508.07902
+    abstract: >
+      Large language models (LLMs) show promise in offering emotional support and generating
+      empathetic responses for individuals in distress, but their ability to deliver culturally
+      sensitive support remains underexplored due to a lack of resources. In this work, we
+      introduce CultureCare, the first dataset designed for this task, spanning four cultures and
+      including 1729 distress messages, 1523 cultural signals, and 1041 support strategies with
+      fine-grained emotional and cultural annotations. Leveraging CultureCare, we develop and test
+      four adaptation strategies for guiding three state-of-the-art LLMs toward culturally
+      sensitive responses, conduct comprehensive evaluations using LLM-as-a-Judge, in-culture
+      human annotators, and clinical psychologists, show that adapted LLMs outperform anonymous
+      online peer responses, and explore the application of LLMs in clinical training.
+
+  - key: adilazuarda2025narratives
+    title: "From Surveys to Narratives: Rethinking Cultural Value Adaptation in LLMs"
+    handle: "From Surveys to Narratives"
+    authors: [F Adilazuarda, CC Liu, I Gurevych, AF Aji]
+    year: 2025
+    venue: EMNLP
+    url: https://arxiv.org/abs/2505.16408
+    abstract: >
+      Adapting cultural values in Large Language Models (LLMs) presents significant challenges,
+      particularly due to biases and limited training data. Prior work primarily aligns LLMs with
+      different cultural values using World Values Survey (WVS) data. However, it remains unclear
+      whether this approach effectively captures cultural nuances or produces distinct cultural
+      representations for various downstream tasks. In this paper, we systematically investigate
+      WVS-based training for cultural value adaptation and find that relying solely on survey data
+      can homogenize cultural norms and interfere with factual knowledge. To investigate these
+      issues, we augment WVS with encyclopedic and scenario-based cultural narratives from
+      Wikipedia and NormAd. While these narratives may have variable effects on downstream tasks,
+      they consistently improve cultural distinctiveness compared to survey data alone.
+
+  - key: liu2025clca
+    title: "Cultural Learning-Based Culture Adaptation of Language Models"
+    handle: "CLCA: Cultural Learning Adaptation"
+    authors: [CC Liu, A Korhonen, I Gurevych]
+    year: 2025
+    venue: ACL
+    url: https://aclanthology.org/2025.acl-long.156.pdf
+    abstract: >
+      Adapting large language models (LLMs) to diverse cultural values is a challenging task, as
+      existing LLMs often reflect the values of specific groups by default, and potentially cause
+      harm to others. In this paper, we present CLCA, a novel framework for enhancing LLM
+      alignment with cultural values based on cultural learning. The framework leverages simulated
+      social interactions to generate conversations in which LLMs engage in role-playing within
+      culturally adapted social scenarios, capturing implicit cultural norms for model
+      fine-tuning. CLCA improves cultural value alignment across various model architectures
+      measured using World Value Survey data, demonstrating the effectiveness of our proposed
+      approach. Our results provide early evidence that understanding intent and social
+      interactions can enhance cultural value adaptation in LLMs.
+
+  - key: liu2025coop
+    title: "Cooperative Behaviour in LLMs via Cultural Evolution of Norms and Strategies"
+    handle: "Cultural Evolution & Cooperation"
+    authors: [CC Liu]
+    year: 2025
+    venue: SocialSim Workshop at COLM
+    url: ""
+    # TODO: Add abstract manually (not publicly indexed on arXiv/ACL Anthology)
+    abstract: ""
+
+  # --- Multicultural Benchmarks & Knowledge -----------------------------------------------------
+
+  - key: nguyen2026riddles
+    title: "CulturalRiddles: A Multicultural Benchmark of Riddles"
+    handle: "CulturalRiddles Benchmark"
+    authors: [MC Nguyen, T Hu, V Anbalagan, H Gagnier, P Sadeghi, F Abdou, et al.]
+    year: 2026
+    status: Under Review
+    venue: arXiv preprint
+    url: https://arxiv.org/pdf/2610.29968
+    abstract: >
+      As LLMs expand their language coverage, evaluating how well they understand and represent
+      diverse cultures becomes increasingly important. However, many benchmarks remain
+      English-centric, with limited cultural coverage and a focus on factual knowledge over its
+      application in real-world cultural contexts. We propose CulturalRiddles, a benchmark of
+      original, culturally grounded riddles created entirely by humans through a participatory
+      community effort, spanning 62 cultures (45 countries, 51 languages). These riddles are
+      deeply rooted in their respective cultures and require abductive and compositional
+      reasoning, alongside detailed factual and social knowledge, language skills, and an
+      understanding of culturally specific associations. We benchmark 28 LLM configurations using
+      both automatic and large-scale human evaluation. Even frontier models achieve at most 22%
+      accuracy in some communities.
+
+  - key: tonga2026archives
+    title: "LLMs as Cultural Archives: Cultural Commonsense Knowledge Graph Extraction"
+    handle: "LLMs as Cultural Archives (CCKG)"
+    authors: [JC Tonga, CC Liu, I Gurevych, F Koto]
+    year: 2026
+    venue: EACL
+    url: https://arxiv.org/abs/2601.17971
+    abstract: >
+      Large language models (LLMs) encode rich cultural knowledge learned from diverse web-scale
+      data, offering an unprecedented opportunity to model cultural commonsense at scale. Yet this
+      knowledge remains mostly implicit and unstructured, limiting its interpretability and use.
+      We present an iterative, prompt-based framework for constructing a Cultural Commonsense
+      Knowledge Graph (CCKG) that treats LLMs as cultural archives, systematically eliciting
+      culture-specific entities, relations, and practices and composing them into multi-step
+      inferential chains across languages. We evaluate CCKG on five countries with human judgments
+      of cultural relevance, correctness, and path coherence. Augmenting smaller LLMs with CCKG
+      improves performance on cultural reasoning and story generation, showing that
+      chain-structured cultural knowledge is a practical substrate for culturally grounded NLP.
+
+  - key: chang2026globalpiqa
+    title: "Global PIQA: Evaluating Physical Commonsense Reasoning Across 100+ Languages and Cultures"
+    handle: "Global PIQA (100+ Languages)"
+    authors: [TA Chang, C Arnett, A Eldesokey, A Sadallah, A Kashar, A Daud, et al.]
+    year: 2026
+    venue: NeurIPS Datasets and Benchmarks (to appear)
+    url: https://arxiv.org/abs/2510.24081
+    abstract: >
+      To date, there exist almost no culturally-specific evaluation benchmarks for large language
+      models (LLMs) that cover a large number of languages and cultures. In this paper, we present
+      Global PIQA, a participatory commonsense reasoning benchmark for over 100 languages,
+      constructed by hand by over 350 researchers from over 65 countries around the world. The 141
+      language varieties in Global PIQA cover five continents, 19 language families, and 24 writing
+      systems. In the non-parallel split of Global PIQA, over 50% of examples reference local
+      foods, customs, traditions, or other culturally-specific elements. In the parallel split, we
+      translate more culturally agnostic commonsense reasoning questions into 131 language
+      varieties, for direct cross-lingual comparisons. We find that state-of-the-art LLMs perform
+      well in aggregate, but exhibit weaker performance in lower-resource languages.
+
+  - key: liu2025survey
+    title: "Culturally Aware and Adapted NLP: A Taxonomy and a Survey of the State of the Art"
+    handle: "Culturally Aware NLP Survey"
+    authors: [CC Liu, I Gurevych, A Korhonen]
+    year: 2025
+    venue: TACL
+    url: https://aclanthology.org/2025.tacl-1.31.pdf
+    abstract: >
+      The surge of interest in culture in NLP has inspired much recent research, but a shared
+      understanding of culture remains unclear, making it difficult to evaluate progress in this
+      emerging area. Drawing on prior research in NLP and related fields, we propose a
+      fine-grained taxonomy of elements in culture that can provide a systematic framework for
+      analyzing and understanding research progress. Using the taxonomy, we survey existing
+      resources and methods for culturally aware and adapted NLP, providing an overview of the
+      state of the art and the research gaps that still need to be filled.
+
+  - key: liu2024maps
+    title: "Are Multilingual LLMs Culturally-Diverse Reasoners? An Investigation into Multicultural Proverbs and Sayings"
+    handle: "MAPS: Multicultural Proverbs"
+    authors: [CC Liu, F Koto, T Baldwin, I Gurevych]
+    year: 2024
+    venue: NAACL
+    url: https://aclanthology.org/2024.naacl-long.112.pdf
+    abstract: >
+      Large language models (LLMs) are highly adept at question answering and reasoning tasks, but
+      when reasoning in a situational context, human expectations vary depending on the relevant
+      cultural common ground. As languages are associated with diverse cultures, LLMs should also
+      be culturally-diverse reasoners. In this paper, we study the ability of a wide range of
+      state-of-the-art multilingual LLMs (mLLMs) to reason with proverbs and sayings in a
+      conversational context. Our experiments reveal that mLLMs know limited proverbs, struggle to
+      reason with figurative proverbs and sayings, and exhibit a culture gap when reasoning about
+      proverbs translated from other languages. We construct and release our evaluation dataset
+      MAPS (MulticulturAl Proverbs and Sayings) for proverb understanding with conversational
+      context for six different languages.
+
+  # --- Multimodal & Figurative NLP --------------------------------------------------------------
+
+  - key: alam2025maya
+    title: "Behind Maya: Building a Multilingual Vision Language Model"
+    handle: "Maya: Multilingual VLM"
+    authors: [N Alam, KR Kanjula, S Guthikonda, T Chung, BKS Vegesna, A Das, et al.]
+    year: 2025
+    venue: VLMs4ALL Workshop at CVPR
+    url: https://arxiv.org/abs/2505.08910
+    abstract: >
+      In recent times, we have seen a rapid development of large Vision-Language Models (VLMs).
+      They have shown impressive results on academic benchmarks, primarily in widely spoken
+      languages but lack performance on low-resource languages and varied cultural contexts. To
+      address these limitations, we introduce Maya, an open-source Multilingual VLM. Our
+      contributions are a multilingual image-text pretraining dataset in eight languages, based on
+      the LLaVA pretraining dataset, and a multilingual image-text model supporting these
+      languages, enhancing cultural and linguistic comprehension in vision-language tasks.
+
+  - key: liu2023xvqa
+    title: "Delving Deeper into Cross-lingual Visual Question Answering"
+    handle: "Cross-lingual VQA"
+    authors: [CC Liu, J Pfeiffer, A Korhonen, I Vulić, I Gurevych]
+    year: 2023
+    venue: Findings of EACL
+    url: https://aclanthology.org/2023.findings-eacl.186.pdf
+    abstract: >
+      Visual question answering (VQA) is one of the crucial vision-and-language tasks. Yet,
+      existing VQA research has mostly focused on the English language, due to a lack of suitable
+      evaluation resources. Previous work on cross-lingual VQA has reported poor zero-shot
+      transfer performance of current multilingual multimodal Transformers with large gaps to
+      monolingual performance, without any deeper analysis. In this work, we delve deeper into the
+      different aspects of cross-lingual VQA, aiming to understand the impact of modeling methods
+      and choices as well as learning biases including question types and modality biases in
+      cross-lingual setups. We show that simple modifications to the standard training setup can
+      substantially reduce the transfer gap to monolingual English performance, yielding +10
+      accuracy points over existing methods.
+
+  - key: geigle2023vision
+    title: "One Does Not Fit All! On the Complementarity of Vision Encoders for Vision and Language Tasks"
+    handle: "Complementarity of Vision Encoders"
+    authors: [G Geigle, CC Liu, J Pfeiffer, I Gurevych]
+    year: 2023
+    venue: RepL4NLP Workshop at ACL
+    url: https://aclanthology.org/2023.repl4nlp-1.9.pdf
+    abstract: >
+      Current multimodal models, aimed at solving Vision and Language (V+L) tasks, predominantly
+      repurpose Vision Encoders (VE) as feature extractors. While many VEs of different
+      architectures, trained on different data and objectives, are publicly available, they are
+      not designed for downstream V+L tasks. Nonetheless, most current work assumes that a single
+      pre-trained VE can serve as a general-purpose encoder. In this work, we aim to understand
+      whether the information stored within different VEs is complementary, i.e., if providing the
+      model with features from multiple VEs can improve performance on a target task. We
+      exhaustively experiment with three popular VEs on six downstream V+L tasks and show that
+      diverse VEs complement each other beyond simple ensemble effects.
+
+  - key: liu2022figmemes
+    title: "FigMemes: A Dataset for Figurative Language Identification in Politically-Opinionated Memes"
+    handle: "FigMemes: Figurative Language"
+    authors: [CC Liu, G Geigle, R Krebs, I Gurevych]
+    year: 2022
+    venue: EMNLP
+    url: https://aclanthology.org/2022.emnlp-main.476.pdf
+    abstract: >
+      Real-world politically-opinionated memes often rely on figurative language to cloak
+      propaganda and radical ideas to help them spread. These memes are fast-evolving in both
+      topics and visuals and it remains unclear whether current multimodal machine learning models
+      are robust to such distribution shifts. To enable future research into this area, we present
+      FigMemes, a dataset for figurative language classification in politically-opinionated memes,
+      with annotations of six commonly used types of figurative language across a wide range of
+      topics and visual styles. We evaluate unimodal and multimodal models and analyze their
+      ability to generalize across distribution shifts in memes.
+
+  # --- Generalization, Representations & Emotion ------------------------------------------------
+
+  - key: liu2024early
+    title: "Early Period of Training Impacts Out-of-Distribution Generalization"
+    handle: "Early Training & OOD Generalization"
+    authors: [CC Liu, I Gurevych]
+    year: 2024
+    venue: HiLD Workshop at ICML
+    url: https://arxiv.org/pdf/2403.15210
+    abstract: >
+      Prior research shows that differences in the early period of neural network training
+      significantly impact in-distribution (ID) performance, yet the implications of early
+      learning dynamics on out-of-distribution (OOD) generalization remain poorly understood. In
+      this work, we investigate the relationship between learning dynamics, OOD generalization under
+      covariate shift, and the early period of neural network training using the trace of Fisher
+      Information and sharpness with gradual unfreezing. Through empirical experiments on both
+      image and text data, we show that changing the number of trainable parameters during the
+      early period of training via gradual unfreezing can significantly improve OOD results and
+      provide Pareto improvements in ID and OOD performance.
+
+  - key: liu2024fun
+    title: "FUN with Fisher: Improving Generalization of Adapter-Based Cross-lingual Transfer with Scheduled Unfreezing"
+    handle: "FUN with Fisher: Cross-lingual Transfer"
+    authors: [CC Liu, J Pfeiffer, I Vulić, I Gurevych]
+    year: 2024
+    venue: NAACL
+    url: https://aclanthology.org/2024.naacl-long.111.pdf
+    abstract: >
+      Standard fine-tuning of language models typically performs well on in-distribution data, but
+      suffers with generalization to distribution shifts. In this work, we aim to improve the
+      generalization of adapter-based cross-lingual task transfer where such cross-language
+      distribution shifts are imminent. We investigate scheduled unfreezing algorithms for
+      fine-tuning task adapters and show they close the gap to full fine-tuning and achieve
+      stronger cross-lingual transfer performance. Using Fisher Information, we reveal that
+      scheduled unfreezing induces different learning dynamics that correlate with cross-lingual
+      generalization, and propose a general scheduled unfreezing algorithm achieving an average of
+      2 points improvement over four datasets.
+
+  - key: cao2026pilaps
+    title: "PILAPS: A Bilingual Benchmark for Evaluating Pragmatic Inference across Phenomena and Settings"
+    handle: "PILAPS: Pragmatic Inference"
+    authors: [J Cao, A Korhonen, CC Liu]
+    year: 2026
+    status: Under Review
+    venue: arXiv preprint
+    url: https://arxiv.org/pdf/2611.25459
+    abstract: >
+      Recent work reports strong pragmatic performance by large language models (LLMs) in English,
+      yet whether this performance generalises across languages and evaluation settings remains
+      unclear. We introduce PILAPS, a bilingual English/Mandarin Chinese benchmark covering eight
+      pragmatic phenomena across purpose-written and dialogue-derived items, with both culturally
+      adapted and independently sourced data. Evaluating eight LLMs from four families across
+      model sizes and prompting strategies reveals substantial variation across models and
+      pragmatic phenomena: compared with human participants, models are more prone to literal
+      interpretations in conversational contexts, with Theory-of-Mind prompting lowering literal
+      errors while Chain-of-Thought prompting slightly raises them.
+
+  - key: liu2019dens
+    title: "DENS: A Dataset for Multi-Class Emotion Analysis"
+    handle: "DENS: Multi-Class Emotion Analysis"
+    authors: [CC Liu, M Osama, A De Andrade]
+    year: 2019
+    venue: EMNLP
+    url: https://aclanthology.org/D19-1656.pdf
+    abstract: >
+      We introduce a new dataset for multi-class emotion analysis from long-form narratives in
+      English. The Dataset for Emotions of Narrative Sequences (DENS) was collected from both
+      classic literature available on Project Gutenberg and modern online narratives available on
+      Wattpad, annotated using Amazon Mechanical Turk. A number of statistics and baseline
+      benchmarks are provided for the dataset, where fine-tuning a pre-trained BERT model achieves
+      the best results with an average micro-F1 score of 60.4%, demonstrating a novel opportunity
+      in emotion analysis beyond sentence-level techniques.
